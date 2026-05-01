@@ -1,0 +1,2 @@
+# AI-Based-Medical-Diagnosis-and-Clinical-Decision-Support-System..
+The project scope covers the development of an AI-based medical diagnosis tool that helps users to identify health conditions by entering symptoms. Key modules include User Registration and Login, Symptom Checker, AI-Generated Diagnosis and Administrative Controls. These modules ensure a seamless user experience, accurate symptom analysis.
